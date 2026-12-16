@@ -219,7 +219,7 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 <span class="av" aria-hidden="true">VL</span>
 <span class="bn"><b>Vincent Lopez</b><span>Chair, CMS HTE EHR Workgroup</span></span>
 </div>
-<p class="stat">Proposed working draft · Implementation Guide v1.2 · Section 3.0 pending CMS confirmation · Pending vendor validation · Updated December 2026</p>
+<p class="stat">Proposed working draft · Implementation Guide v1.3 · Section 3.0 pending CMS confirmation · Pending vendor validation · Updated December 2026</p>
 </div>
 <div class="art"><svg viewBox="0 0 640 400" role="img" aria-label="Round trip: a patient app shares data into the EHR front door, staff and clinicians accept it by role into the legal medical record, and the visit summary returns from the record to the same app at visit close." font-family="Public Sans, Arial, sans-serif">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2ec7c7"/></marker><marker id="aw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0b45a"/></marker></defs>
@@ -625,8 +625,8 @@ mark{background:#ffe27a;color:#141a3a;border-radius:3px}
 <section id="guide">
 <div class="k">Full implementation guide</div>
 <h2>The full implementation guide</h2>
-<p class="lede">The complete v1.2 text, in short chapters. The v1.2 text still says December 2026; the milestone has since moved to February 2027. Pick your role to see where to start; open only what you need.</p>
-<p class="key ponly"><b>In short</b><span>Start with v1.2 chapter 3 and Part B. The rest is reference material.</span></p>
+<p class="lede">The complete v1.3 text, in short chapters. v1.3 is v1.2 with the MVP milestone moved to February 2027; no requirement text changed. Pick your role to see where to start; open only what you need.</p>
+<p class="key ponly"><b>In short</b><span>Start with v1.3 chapter 3 and Part B. The rest is reference material.</span></p>
 <p class="key tonly"><b>Requirement</b><span>Appendix A is normative and governs Part A's summaries. Part B is informative. Where V1 and v1.2 differ, v1.2 applies.</span></p>
 <div class="rolepick" role="group" aria-label="Read by role"><span class="lbl">I am</span><button data-g="all" aria-pressed="true">Everyone</button><button data-g="EHR vendors" aria-pressed="false">an EHR vendor</button><button data-g="Providers" aria-pressed="false">a provider or health system</button><button data-g="App developers" aria-pressed="false">a patient app developer</button><button data-g="Networks and CMS" aria-pressed="false">a network or CMS</button></div>
 <div class="startw" id="startw"></div>
@@ -648,8 +648,7 @@ mark{background:#ffe27a;color:#141a3a;border-radius:3px}
 <tbody>
 <tr class="odd">
 <td>Version</td>
-<td>1.2, formal MVP edition of the EHR Vendor Implementation Guide
-Working Draft 1.1 (5 Sep 2026)</td>
+<td>1.3 (16 Dec 2026), formal MVP edition of the EHR Vendor Implementation Guide Working Draft 1.1 (5 Sep 2026)</td>
 </tr>
 <tr class="even">
 <td>Status</td>
@@ -680,6 +679,7 @@ capitals</td>
 </tr>
 </tbody>
 </table></div>
+<p>What changed from 1.2: the MVP milestone moves from December 2026 to February 2027 throughout, and Decision 7 now records February 2027. No requirement text, ID or test changed.</p>
 <p>What changed from 1.1: the Phase 2 content is recast as one MVP built
 around bidirectional write-back, the open write-back items carry a
 recommendation each, and Section 6 adds named test scenarios. Sections
@@ -829,35 +829,35 @@ ones are marked retired.</p></li>
 <tr class="odd">
 <td>AUD</td>
 <td>Auditability</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>5</td>
 <td>7.9</td>
 </tr>
 <tr class="even">
 <td>QSTN</td>
 <td>FHIR Questionnaires</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>9</td>
 <td>7.10</td>
 </tr>
 <tr class="odd">
 <td>SCH</td>
 <td>SMART Scheduling</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>11</td>
 <td>7.11</td>
 </tr>
 <tr class="even">
 <td>WBK</td>
 <td>Write-Back and Reconciliation</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>17</td>
 <td>7.12</td>
 </tr>
 <tr class="odd">
 <td>NTF</td>
 <td>Encounter and Appointment Notifications</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>6</td>
 <td>7.13</td>
 </tr>
@@ -865,7 +865,7 @@ ones are marked retired.</p></li>
 <td>XC</td>
 <td>Cross-cutting network dependencies (DCR, reciprocal onboarding,
 Record Locator Service)</td>
-<td>2 (December 2026 deliverables)</td>
+<td>2 (February 2027 deliverables)</td>
 <td>4</td>
 <td>8</td>
 </tr>
@@ -952,7 +952,7 @@ note on the EHR-driven workflow.</p></li>
 (Decision 16).</p></li>
 <li><p>EHR-SHL-04 effectively becomes SHALL through EHR-WBK-01 to
 06.</p></li>
-<li><p>Phase 2 due date: from 1 October 2026 to December 2026 (Decision
+<li><p>Phase 2 due date: from 1 October 2026 to February 2027 (Decision
 7).</p></li>
 </ul>
 </div></details><div class="iggw"><p class="iggrp">Part A: Requirements (normative)</p><details class="about"><summary>About this part</summary><div class="igintro">
@@ -1116,7 +1116,7 @@ marked recommended are Workgroup recommendations awaiting the decisions
 in Section 7.</p>
 <h3 id="g12-capability-inventory">2.1 Capability inventory</h3>
 <p>There are 14 capabilities and 87 requirements in total: 8 delivered
-in July 2026, and 6 due in December 2026. Seven of the 14 make up this
+in July 2026, and 6 due in February 2027. Seven of the 14 make up this
 MVP.</p>
 <p><strong>Delivered July 2026 (Phase 1): 8 capabilities, 35
 requirements</strong></p>
@@ -1186,7 +1186,7 @@ requirements</strong></p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Due December 2026 (Phase 2): 6 capabilities, 52
+<p><strong>Due February 2027 (Phase 2): 6 capabilities, 52
 requirements</strong></p>
 <div class="tw"><table>
 <colgroup>
@@ -1251,7 +1251,7 @@ requirements</strong></p>
 </tbody>
 </table></div>
 <p>Working Draft 1.1 dated Phase 2 to 1 October 2026; this guide uses
-December 2026. Open items for each capability are in Section 7 and in
+February 2027. Open items for each capability are in Section 7 and in
 Working Draft 1.1, Appendix B.</p>
 <h3 id="g12-july-2026-baseline-the-35-statements">2.2 July 2026 baseline:
 the 35 statements</h3>
@@ -1843,7 +1843,7 @@ MVP. Full requirement text is in Appendix A.</p>
 <h3 id="g12-fhir-questionnaires-ehr-qstn">4.1 FHIR Questionnaires
 (EHR-QSTN)</h3>
 <p>The Kill the Clipboard Workgroup is prioritising the EHR-driven path
-for December 2026: the EHR issues the questionnaire, the app renders it,
+for February 2027: the EHR issues the questionnaire, the app renders it,
 and the response is written back on Path B. Under that model, serving
 definitions (EHR-QSTN-02) and pre-filling with $populate (EHR-QSTN-06)
 carry the weight, so this guide recommends raising EHR-QSTN-06 from
@@ -2269,7 +2269,7 @@ matching</td>
 <tr class="odd">
 <td>7</td>
 <td>One milestone date</td>
-<td>Publish December 2026 as the single milestone date, replacing 1
+<td>Publish February 2027 as the single milestone date, replacing 1
 October 2026</td>
 <td>All Phase 2 statements</td>
 <td>V1.1 Decision 7</td>
@@ -2657,7 +2657,7 @@ a Workgroup decision.</p></li>
 </div></details><details class="igc" id="g12-workflow-4-pre-visit-questionnaires-ehr-driven"><summary><span class="igt"><span class="igh">Workflow 4: Pre-visit questionnaires (EHR-driven)</span><span class="igs">Sending, completing and receiving the five agreed questionnaires.</span><span class="igtags"><span class="rc" style="--rc:#00a3b4">EHR vendors</span><span class="rc" style="--rc:#5b6cff">App developers</span><span class="rc" style="--rc:#d08a20">Providers</span></span></span></summary><div class="igb">
 <p>The EHR sends the questionnaire, the app renders it, and the answers
 come back to staging, not the chart. The Kill the Clipboard Workgroup is
-prioritising this EHR-driven path for December 2026.</p>
+prioritising this EHR-driven path for February 2027.</p>
 <p><strong>Trigger:</strong> an appointment is booked or a visit is
 coming up. <strong>Actors:</strong> EHR, patient app, patient,
 front-desk staff, clinician.</p>
@@ -2694,8 +2694,7 @@ valid.</p></li>
 <li><p>Questionnaire hosted elsewhere: whether the EHR must accept a
 response to a Questionnaire it does not host is still open.</p></li>
 <li><p>Provider feedback shows limited appetite for externally collected
-questionnaires, so this workflow may be rescoped before the December
-2026 milestone.</p></li>
+questionnaires, so this workflow may be rescoped before the February 2027 milestone.</p></li>
 </ul>
 </div></details><details class="igc" id="g12-workflow-5-check-in-and-inbound-write-back"><summary><span class="igt"><span class="igh">Workflow 5: Check-in and inbound write-back</span><span class="igs">Check-in, staging, checks and acceptance by role.</span><span class="igtags"><span class="rc" style="--rc:#00a3b4">EHR vendors</span><span class="rc" style="--rc:#d08a20">Providers</span><span class="rc" style="--rc:#5b6cff">App developers</span></span></span></summary><div class="igb">
 <p>Everything the patient shares at check-in lands in staging, and a
@@ -3232,10 +3231,10 @@ necessary standard.</td>
 </tbody>
 </table></div>
 <h3 id="g12-a.2-december-2026-deliverables-phase-2-52-requirements">A.2
-December 2026 deliverables (Phase 2): 52 requirements</h3>
+February 2027 deliverables (Phase 2): 52 requirements</h3>
 <p>Working Draft 1.1 dates these to 1 October 2026; this guide uses
-December 2026 (Decision 7). Where a statement names 1 October 2026, read
-December 2026 once Decision 7 is agreed.</p>
+February 2027 (Decision 7). Where a statement names 1 October 2026, read
+February 2027 once Decision 7 is agreed.</p>
 <div class="tw"><table>
 <colgroup>
 <col/>
@@ -4527,10 +4526,10 @@ draw();
 const tests=[["T1","Round trip: patient shares medications and a questionnaire at check-in; encounter closes","Both staged with Provenance; Task goes received, in-progress, completed; summary reaches the app with no patient action","WBK-00a to 00c, 01, 02, 08 to 10"],["T2","Boomerang: app sends back a medication that came from this EHR","Suppressed as duplicate and counted on the Task; nothing new in the chart","WBK-03, 10"],["T3","Unclear identity: an allergy with no source identifier that resembles one on file","Shown as a candidate duplicate; not merged","WBK-04"],["T4","Role gate: front-desk user accepts an address change, then tries to accept a medication list","Address accepted; medication list blocked pending clinician","WBK-05"],["T5","Rejection: clinician declines a submitted problem","Kept in staging with disposition; not in the chart","WBK-06"],["T6","Invalid questionnaire response","OperationOutcome returned; nothing staged as valid","QSTN-03"],["T7","Revoked link: patient revokes the check-in link before encounter close","Summary still delivered by the return mechanism","WBK-00a, Decision 5"],["T8","PDF/A-3 fallback received","Embedded bundle extracted and staged; Task created","WBK-11"],["T9","Patient shares nothing","Check-in and appointment proceed normally","WBK-13, QSTN-08"],["T10","Encounter recorded for a subscribed record","Subscriber notified within 24 hours; latency logged","NTF-03, 06"],["T11","Any scenario above","Audit record with requester, time, and Purpose of Use","AUD-01"],["T12","Network query for a patient with discrete data and a scanned document","US Core resources plus DocumentReference with binary attachment; no preference filtering","DAT-01, 02"],["T13","Inbound exchange whose patient cannot be matched","Task set to failed; nothing staged against another patient","PMT-01, WBK-08"]];
 $('tests').innerHTML=tests.map(t=>`<tr><td><b>${t[0]}</b></td><td>${esc(t[1])}</td><td>${esc(t[2])}</td><td><code>${esc(t[3])}</code></td></tr>`).join('');
 
-const dec=[[1,"Notification transport","FHIR Subscriptions R5 Backport","NTF-01 to 06"],[2,"Publish patient matching, NPD and Rules of the Road at versioned, citable URLs","Publish all three before the MVP is final","PMT, NPD, all testing"],[3,"Name the five community-agreed questionnaires","Canonical URLs and LOINC codes for each","QSTN-01 to 09"],[4,"Scheduling binding","IHE ITI Scheduling (R4); Argonaut as heritage only","SCH-01 to 11"],[5,"Return channel for the visit summary","Notify the app's endpoint and serve from the patient access API; EHR-minted SMART Health Link as fallback","WBK-00a",1],[6,"Is Auditability Phase 1 or Phase 2?","Keep in Phase 2 and in the MVP","AUD-01 to 05"],[7,"One milestone date","One date for all Phase 2 statements, now February 2027 (v1.2 text: December 2026, replacing October 1, 2026)","all Phase 2 statements"],[8,"FHIR form of the visit summary","Document Bundle with Composition over US Core resources","WBK-00b",1],[9,"Which encounters carry the return obligation","Kill the Clipboard encounters only, for the MVP","WBK-00a",1],[10,"What a patient app may write directly","QuestionnaireResponse only, scope granted at DCR onboarding","WBK-07",1],[11,"72-hour disposition service level","Confirm with provider organizations before it is final","WBK-09"],[12,"Whether the patient sees rejected data","Yes: show the disposition and a reason category","WBK-06"],[13,"Audit schema","FHIR AuditEvent","AUD-01 to 05"],[14,"Liability for accepted patient-supplied data","CMS to state it; the guide fixes the acceptance model","WBK-01, 05"],[15,"Unstructured exchange: present obligation or roadmap","Present obligation, using DocumentReference with binary attachments","DAT-01, FHR-03"],[16,"PDFs received by link: record or staging","Staging first, filed on acceptance","SHL-03, WBK-01"]];
+const dec=[[1,"Notification transport","FHIR Subscriptions R5 Backport","NTF-01 to 06"],[2,"Publish patient matching, NPD and Rules of the Road at versioned, citable URLs","Publish all three before the MVP is final","PMT, NPD, all testing"],[3,"Name the five community-agreed questionnaires","Canonical URLs and LOINC codes for each","QSTN-01 to 09"],[4,"Scheduling binding","IHE ITI Scheduling (R4); Argonaut as heritage only","SCH-01 to 11"],[5,"Return channel for the visit summary","Notify the app's endpoint and serve from the patient access API; EHR-minted SMART Health Link as fallback","WBK-00a",1],[6,"Is Auditability Phase 1 or Phase 2?","Keep in Phase 2 and in the MVP","AUD-01 to 05"],[7,"One milestone date","One date for all Phase 2 statements, February 2027 (v1.3; v1.2 proposed December 2026, replacing October 1, 2026)","all Phase 2 statements"],[8,"FHIR form of the visit summary","Document Bundle with Composition over US Core resources","WBK-00b",1],[9,"Which encounters carry the return obligation","Kill the Clipboard encounters only, for the MVP","WBK-00a",1],[10,"What a patient app may write directly","QuestionnaireResponse only, scope granted at DCR onboarding","WBK-07",1],[11,"72-hour disposition service level","Confirm with provider organizations before it is final","WBK-09"],[12,"Whether the patient sees rejected data","Yes: show the disposition and a reason category","WBK-06"],[13,"Audit schema","FHIR AuditEvent","AUD-01 to 05"],[14,"Liability for accepted patient-supplied data","CMS to state it; the guide fixes the acceptance model","WBK-01, 05"],[15,"Unstructured exchange: present obligation or roadmap","Present obligation, using DocumentReference with binary attachments","DAT-01, FHR-03"],[16,"PDFs received by link: record or staging","Staging first, filed on acceptance","SHL-03, WBK-01"]];
 $('dec').innerHTML=dec.map(d=>`<div class="${d[4]?'bl':''}"><i>${d[0]}</i><b>${esc(d[1])}</b><span>Recommendation: ${esc(d[2])}</span><small>Affects ${/^[A-Z]{2,4}[-,]/.test(d[3])?'EHR-':''}${esc(d[3])}</small></div>`).join('');
 
-const tl=[["d","July 27, 2026","July 2026 baseline delivered","8 capabilities and 35 requirements; they stay in force as MVP prerequisites."],["d","December 2026","Implementation Guide v1.2 and Ecosystem v2.0","One MVP built around bidirectional write-back, with the Section 3.0 position for CMS."],["d","December 9–10, 2026","HTE Year-End Update and Connect-a-thon","First hands-on test event for the round trip."],["n","Now","Consolidate Connect-a-thon results","Record each vendor against T1 to T13 and publish dated test logs."],["n","Now","Submit Section 3.0 for CMS confirmation","Confirmation closes Decisions 5, 8, 9, 10, 11, 12 and 16."],["n","Now","Vendor validation of the deliverables","Each EHR confirms the seven capabilities are buildable; every item is pending vendor validation today."],["n2","Before the MVP is final","Close the remaining decisions","Decisions 1–4, 6, 7, 13–15 and the baseline items 17–25, including CMS's liability position."],["n2","Before the MVP is final","Define conformance","Test harness owner, self-attested or network-verified, relation to ONC/ASTP certification, re-attestation cadence."],["n2","February 2027","MVP milestone","The current milestone for all 52 Phase 2 statements, moved from the December 2026 date set by Decision 7."],["","2027","Phase 3 and use cases 7–12","Bulk FHIR, clinical trials access points and quality measure binding; pharmacy, price transparency, real-time benefits and imaging under investigation."]];
+const tl=[["d","July 27, 2026","July 2026 baseline delivered","8 capabilities and 35 requirements; they stay in force as MVP prerequisites."],["d","December 2026","Implementation Guide v1.2 and Ecosystem v2.0","One MVP built around bidirectional write-back, with the Section 3.0 position for CMS."],["d","December 9–10, 2026","HTE Year-End Update and Connect-a-thon","First hands-on test event for the round trip."],["d","December 16, 2026","Implementation Guide v1.3","The MVP milestone moved to February 2027 throughout; no requirement text changed."],["n","Now","Consolidate Connect-a-thon results","Record each vendor against T1 to T13 and publish dated test logs."],["n","Now","Submit Section 3.0 for CMS confirmation","Confirmation closes Decisions 5, 8, 9, 10, 11, 12 and 16."],["n","Now","Vendor validation of the deliverables","Each EHR confirms the seven capabilities are buildable; every item is pending vendor validation today."],["n2","Before the MVP is final","Close the remaining decisions","Decisions 1–4, 6, 7, 13–15 and the baseline items 17–25, including CMS's liability position."],["n2","Before the MVP is final","Define conformance","Test harness owner, self-attested or network-verified, relation to ONC/ASTP certification, re-attestation cadence."],["n2","February 2027","MVP milestone","The current milestone for all 52 Phase 2 statements, moved from the December 2026 date set by Decision 7."],["","2027","Phase 3 and use cases 7–12","Bulk FHIR, clinical trials access points and quality measure binding; pharmacy, price transparency, real-time benefits and imaging under investigation."]];
 $('tl').innerHTML=tl.map(t=>`<li class="${t[0]}"><div class="w">${esc(t[1])}${t[0]=='d'?' · done':''}</div><b>${esc(t[2])}</b><span>${esc(t[3])}</span></li>`).join('');
 
 
@@ -4828,7 +4827,7 @@ $('ecox').addEventListener('click',()=>$('ecov').classList.remove('open'));
 $('zin').addEventListener('click',()=>{zw=Math.min(5000,zw*1.25);zset()});$('zout').addEventListener('click',()=>{zw=Math.max(600,zw/1.25);zset()});
 addEventListener('keydown',e=>{if(e.key=='Escape'){$('ecov').classList.remove('open');$('prev').classList.remove('open')}});
 async function ecoDL(m){try{const d=await getDL();if(!d){ecoOpen();m.textContent='The full-size diagram is open; right-click it to save.';return}
- m.textContent='Preparing…';const blob=await (await fetch('assets/ecosystem.png')).blob();await d.save({filename:'HTE_EHR_Interoperability_Ecosystem_v2.0_Dec2026.png',data:blob});m.textContent='Saved.'}catch(err){m.textContent=err&&err.code=='declined'?'Download cancelled.':'That download did not work here. Use Open full size and save the image.'}}
+ m.textContent='Preparing…';const blob=await (await fetch('assets/ecosystem.png')).blob();await d.save({filename:'HTE_EHR_Interoperability_Ecosystem_v2.0.png',data:blob});m.textContent='Saved.'}catch(err){m.textContent=err&&err.code=='declined'?'Download cancelled.':'That download did not work here. Use Open full size and save the image.'}}
 $('ecodl').addEventListener('click',()=>ecoDL($('ecomsg')));
 
 const LAY=[["#5b6cff","Identity","Proving who the patient is",[["NIST SP 800-63-4 (IAL2/AAL2)","nist"]]],
@@ -4937,7 +4936,7 @@ $('faqlist').innerHTML=FAQ.map((f,i)=>`<details ${i<3?'open':''}><summary>${esc(
     while(i>=0){f.append(t.slice(last,i));const mk=document.createElement('mark');mk.textContent=t.slice(i,i+q.length);f.append(mk);hits++;last=i+q.length;i=lt.indexOf(q,last)}f.append(t.slice(last));n.replaceWith(f)}}});
   $('igcnt').textContent=secs?`${hits} match${hits==1?'':'es'} in ${secs} chapter${secs==1?'':'s'}`:'No matches. Try a shorter word, or choose Everyone.'},250)});
  $('igdl').addEventListener('click',async()=>{const m=$('igcnt');try{const d=await getDL();if(!d){m.textContent='The download could not start. Please try again, or use another browser.';return}
-  const blob=await (await fetch('files/CMS_HTE_EHR_MVP_Implementation_Guide_v1.2.docx')).blob();await d.save({filename:'CMS_HTE_EHR_MVP_Implementation_Guide_v1.2.docx',data:blob});m.textContent='Saved.'}catch(err){m.textContent=err&&err.code=='declined'?'Download cancelled.':'That download did not work here.'}});}
+  const blob=await (await fetch('files/CMS_HTE_EHR_MVP_Implementation_Guide_v1.3.docx')).blob();await d.save({filename:'CMS_HTE_EHR_MVP_Implementation_Guide_v1.3.docx',data:blob});m.textContent='Saved.'}catch(err){m.textContent=err&&err.code=='declined'?'Download cancelled.':'That download did not work here.'}});}
 
 const RD={vendor:["EHR vendors",[["Stage all patient-supplied data apart from the legal record","EHR-WBK-01"],["Record Provenance on every inbound item","EHR-WBK-02"],["Suppress duplicates; send unclear matches to a person","EHR-WBK-03, 04"],["Gate acceptance by role; keep declined items with a reason","EHR-WBK-05, 06"],["Track each exchange on a Task; final within 72 hours","EHR-WBK-08, 09"],["Accept QuestionnaireResponse by direct write from registered apps","EHR-WBK-07, QSTN"],["Return the visit summary Bundle automatically at close","EHR-WBK-00a to 00c"],["Expose SMART Scheduling $find and $book","EHR-SCH"],["Send encounter notifications within 24 hours","EHR-NTF"],["Log every exchange as AuditEvent; keep 7 years","EHR-AUD"],["Support Dynamic Client Registration and the Record Locator Service","EHR-XC"],["Run T1 to T13 and publish dated test logs","Section 6"]]],
 prov:["Providers and health systems",[["Name who accepts demographics and coverage","Front desk"],["Name who accepts clinical data","Licensed clinicians"],["Set up digital check-in by QR code or SMART Health Link","Kill the Clipboard"],["Agree the decline reasons patients will see","Decision 12"],["Confirm the 72-hour decision limit works for your teams","Decision 11"],["Train staff: staging is not the chart","EHR-WBK-01"],["Get your EHR vendor's MVP delivery date","February 2027"]]],
@@ -4953,7 +4952,7 @@ $('rdl').addEventListener('change',e=>{const c=e.target.closest('[data-k]');if(!
 $('rdclear').addEventListener('click',()=>{RD[rdr][1].forEach((x,i)=>delete RDS[rdr+i]);try{localStorage.setItem('hte-ready',JSON.stringify(RDS))}catch(x){}rdDraw()});
 $('rdcopy').addEventListener('click',async()=>{const [t,L]=RD[rdr];const txt=`EHR MVP readiness: ${t}\n`+L.map((x,i)=>`[${RDS[rdr+i]?'x':' '}] ${x[0]} (${x[1]})`).join('\n');try{await navigator.clipboard.writeText(txt);$('rdmsg').textContent='Copied.'}catch(e){$('rdmsg').textContent='Copy is not available here; select the list and copy it.'}});
 rdDraw();
-const OWN={1:["Workgroup","Recommendation: Subscriptions R5 Backport"],2:["CMS","Needs publication"],3:["Workgroup","Recommendation: canonical URLs and LOINC codes"],4:["Workgroup","Recommendation: IHE ITI Scheduling"],5:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],6:["Workgroup","Recommendation: keep in the MVP"],7:["Workgroup","Milestone now February 2027; Decision 7 text still says December 2026"],8:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],9:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],10:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],11:["Providers, then CMS","Needs provider confirmation"],12:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],13:["Workgroup","Recommendation: FHIR AuditEvent"],14:["CMS","Open: policy question"],15:["Workgroup","Recommendation: present obligation"],16:["CMS, by confirming Section 3.0","Proposed in Section 3.0"]};
+const OWN={1:["Workgroup","Recommendation: Subscriptions R5 Backport"],2:["CMS","Needs publication"],3:["Workgroup","Recommendation: canonical URLs and LOINC codes"],4:["Workgroup","Recommendation: IHE ITI Scheduling"],5:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],6:["Workgroup","Recommendation: keep in the MVP"],7:["Workgroup","Recommendation updated to February 2027 in v1.3"],8:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],9:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],10:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],11:["Providers, then CMS","Needs provider confirmation"],12:["CMS, by confirming Section 3.0","Proposed in Section 3.0"],13:["Workgroup","Recommendation: FHIR AuditEvent"],14:["CMS","Open: policy question"],15:["Workgroup","Recommendation: present obligation"],16:["CMS, by confirming Section 3.0","Proposed in Section 3.0"]};
 $('dtrack').innerHTML=dec.map(d=>`<tr><td><b>${d[0]}</b></td><td>${esc(d[1])}${d[4]?' <span class="tg2">blocks write-back</span>':''}</td><td>${esc(OWN[d[0]][0])}</td><td>${esc(OWN[d[0]][1])}</td></tr>`).join('');
 const UCN={a:"Active today",mv:"In the MVP (February 2027)",i:"Under investigation"};
 const UCX={1:"Continues as today",2:"Continues as today",3:"Continues as today, under CMS-0057-F",4:"Continues as today",5:"Continues as today; quality measure binding is a Phase 3 workstream",6:"Build and test now; due February 2027",7:"Being investigated; a candidate for 2027",8:"Being investigated, alongside the Phase 3 clinical trials access points workstream",9:"Being investigated; a candidate for 2027",10:"Being investigated; a candidate for 2027",11:"Being investigated; a candidate for 2027",12:"Phase 3 workstream: Bulk FHIR"};
