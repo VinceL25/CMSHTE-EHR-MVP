@@ -362,7 +362,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">FAQ</div>
 <h2>Frequently asked questions</h2>
 <p class="lede">Short answers, each linked to the part of the guide that governs it. The implementation guide governs if the two differ.</p>
-<div class="faq" id="faq"></div>
+<div class="faq" id="faqlist"></div>
 </section>
 
 <style>
@@ -4916,7 +4916,7 @@ const FAQ=[
 ["Who is liable for patient data once it is accepted?","Still open. The guide fixes the acceptance model (human, role-based); CMS is asked to state the liability position (Decision 14).","#decisions","Decision 14"],
 ["How is conformance checked?","Against the 13 test scenarios, with a dated test log per scenario published where providers and networks can read it. Who runs the harness and whether results are self-attested or network-verified are still to be decided.","#testing","Conformance tests"],
 ["How do I comment or propose a change?","Raise it with the CMS Health Tech Ecosystem EHR Workgroup, through its standing meeting or the chair, Vincent Lopez. Open items are tracked as numbered decisions.","#decisions","Open decisions"]];
-$('faq').innerHTML=FAQ.map((f,i)=>`<details ${i<3?'open':''}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p><a href="${f[2]}">See: ${esc(f[3])}</a></details>`).join('');
+$('faqlist').innerHTML=FAQ.map((f,i)=>`<details ${i<3?'open':''}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p><a href="${f[2]}">See: ${esc(f[3])}</a></details>`).join('');
 
 {const ver='igv12';const cs=()=>[...document.querySelectorAll('#igv12 .igc')];
  cs().forEach(d=>d.dataset.tags=[...d.querySelectorAll('.igtags .rc')].map(x=>x.textContent).join('|'));
