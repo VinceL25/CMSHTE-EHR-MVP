@@ -27,6 +27,20 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 .pl{font-size:15px;color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+.hero h1 .h1b{display:block;font-size:.52em;font-weight:700;line-height:1.2;letter-spacing:0;color:var(--teal);margin-top:10px}
+.auth{display:flex;align-items:center;gap:14px;margin-top:26px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:14px;max-width:560px;box-shadow:0 6px 20px rgba(13,16,71,.06)}
+.auth .av{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#181f8c,#00a3b4);color:#fff;font-weight:800;font-size:19px;letter-spacing:.02em}
+.auth .ai{display:flex;flex-direction:column;min-width:0;flex:1}
+.auth .al{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.auth .ai b{font-size:18px;color:var(--ink);line-height:1.25}
+.auth .ar{font-size:14px;color:var(--mute);line-height:1.35}
+.auth .ak{display:flex;gap:14px;margin-top:5px;font-size:13px;font-weight:700}
+.auth .ak a{color:var(--brand)}
+.auth .ad{flex:none;text-align:right;font-size:12px;color:var(--mute);border-left:1px solid var(--line);padding-left:14px}
+.auth .ad b{display:block;font-size:15px;color:var(--ink)}
+@media(max-width:560px){.auth{flex-wrap:wrap}.auth .ad{border:0;padding:0;text-align:left;width:100%}}
+.facts div{border-top:3px solid var(--teal)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -69,11 +83,17 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 </style>
 <section class="hero"><div class="hin">
 <div>
-<h1>The EHR MVP, from the original July 2026 MVP to February 2027</h1>
+<p class="eyebrow">CMS Health Tech Ecosystem · EHR Workgroup</p>
+<h1>The EHR MVP<span class="h1b">From the original July 2026 MVP to February 2027</span></h1>
 <p class="sub">Two-way exchange, with the EHR as system of record. Patients send their information into the EHR through a checked, reviewed front door. At the end of every visit, the record sends a summary back to them automatically. This guide explains how, for everyone from front-desk staff to FHIR engineers.</p>
 <div class="meta"><span class="chip">Proposed working draft</span><span class="chip">Implementation Guide v1.2</span><span class="chip a">Section 3.0 pending CMS confirmation</span><span class="chip w">Pending vendor validation</span></div>
-<p class="by">Written by <b>Vincent Lopez</b>, Chair, CMS Health Tech Ecosystem EHR Workgroup</p>
-<div class="cta"><a href="#round-trip">Walk through the workflow</a><a href="#standards">Standards explained</a></div>
+<div class="cta"><a href="#round-trip">Walk through the workflow →</a><a href="#standards">Standards explained</a></div>
+<div class="auth" aria-label="Author">
+<div class="av" aria-hidden="true">VL</div>
+<div class="ai"><span class="al">Author</span><b>Vincent Lopez</b><span class="ar">Chair, CMS HTE EHR Workgroup</span><span class="ar">Vice Chair, IEEE P3553</span>
+<span class="ak"><a href="https://www.linkedin.com/in/vincentjlopez" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/VinceL25" target="_blank" rel="noopener">GitHub</a><a href="https://orcid.org/0009-0004-8738-5982" target="_blank" rel="noopener">ORCID</a></span></div>
+<div class="ad"><span>Updated</span><b>Dec 2026</b></div>
+</div>
 </div>
 <div class="art"><svg viewBox="0 0 640 400" role="img" aria-label="Round trip: a patient app shares data into the EHR front door, staff and clinicians accept it by role into the legal medical record, and the visit summary returns from the record to the same app at visit close." font-family="Public Sans, Arial, sans-serif">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2ec7c7"/></marker><marker id="aw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0b45a"/></marker></defs>
