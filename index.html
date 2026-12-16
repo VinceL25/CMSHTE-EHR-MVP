@@ -51,7 +51,7 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 .gs .gn{font-size:14px;color:var(--ink)}
 .gs .gn b{color:var(--teal)}
 .gs .gc{font-weight:800;color:var(--teal);font-size:14px;text-align:right}
-.gs .gbar{grid-column:1/-1;margin:2px 0}
+.gs .gbar{grid-column:1/-1;margin:2px 0;height:5px}
 .gs .gtog{font:inherit;font-size:13px;font-weight:700;color:var(--brand);background:none;border:1.5px solid var(--line);border-radius:8px;min-height:30px;padding:0 10px;cursor:pointer}
 .gs .gl{grid-column:1/-1;font-size:14px}
 .gs .gl p{margin:2px 0 4px;color:var(--mute)}
@@ -68,7 +68,7 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 .flow li.done::before{content:"✓";background:var(--teal);color:#fff}
 .flow li.now{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 22%,transparent)}
 .flow li.now::before{background:var(--brand);color:#fff}
-.stage{display:grid;grid-template-columns:236px minmax(0,1.15fr) minmax(0,1fr);gap:12px;height:clamp(420px,calc(100vh - 440px),620px)}
+.stage{display:grid;grid-template-columns:236px minmax(0,1.15fr) minmax(0,1fr);gap:12px;height:clamp(400px,calc(100vh - 500px),600px)}
 .stage>*{min-height:0}
 .stage .ph{display:flex;padding:10px;border-radius:30px}
 .stage .ph .scr{flex:1;min-height:0;overflow:auto;padding:12px;gap:8px}
@@ -124,7 +124,7 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 .con .tabs2 button[aria-selected=true]{background:#2ec7c7;border-color:#2ec7c7;color:#0b0f2e}
 .con .tabs2 span{font-size:11px;opacity:.75;margin-left:3px}
 .cbtn{display:flex;gap:6px}
-.conb{height:150px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;line-height:1.5}
+.conb{height:124px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;line-height:1.5}
 .conb .e>span{margin:0;padding:0}
 .conb .e{display:grid;grid-template-columns:60px 128px 50px minmax(0,1fr) 40px;gap:8px;align-items:baseline;padding:4px 10px;border-bottom:1px solid #161c52;cursor:pointer}
 .conb .e:hover{background:#121852}
@@ -149,6 +149,27 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 @media(max-width:640px){.stage{grid-template-columns:minmax(0,1fr)}.stage .ph{max-height:none}.stage .ph .scr{max-height:520px}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.conb .e{grid-template-columns:52px 46px minmax(0,1fr) 40px}.conb .who{display:none}.gs{grid-template-columns:minmax(0,1fr) auto}.gs .gtog{grid-column:2;justify-self:end}.gs .gbar{grid-row:3}.gs .gn{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.vf.on .ln{animation:none;top:50%}.conb .e.new{animation:none}}
 </style>
+<style>
+.rt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px 2px}
+.rt svg{display:block;width:100%;height:auto;font-family:Public Sans,Arial,sans-serif}
+.rt .nd rect{fill:var(--soft);stroke:var(--line);stroke-width:1.2}
+.rt .nd.on rect{stroke:var(--ink);stroke-width:1.6}
+.rt .nd .t{font-size:17px;font-weight:700;fill:var(--ink)}
+.rt .nd .v{font-size:15px;fill:var(--mute)}
+.rt .nd .v b,.rt .nd .em{font-weight:700;fill:var(--ink)}
+.rt .ln{fill:none;stroke:var(--line);stroke-width:2.5}
+.rt .ln.in.on{stroke:#00a3b4}
+.rt .ln.out.on{stroke:#d08a20}
+.rt .ln.live{stroke-dasharray:8 7;animation:rtflow .6s linear infinite}
+@keyframes rtflow{to{stroke-dashoffset:-15}}
+.rt .lb{font-size:14px;letter-spacing:.03em;font-weight:700;fill:var(--mute)}
+.rt .lb.in{fill:#00798a}.rt .lb.out{fill:#9a5c00}
+:root[data-mode=dark] .rt .lb.in,:root[data-theme=dark]:not([data-mode=light]) .rt .lb.in{fill:#52d5d5}
+:root[data-mode=dark] .rt .lb.out,:root[data-theme=dark]:not([data-mode=light]) .rt .lb.out{fill:#f0b45a}
+.rt .lb2{font-size:13.5px;fill:var(--mute)}
+.rt .hd{fill:#00a3b4}.rt .hdo{fill:#d08a20}.rt .hdx{fill:var(--line)}
+@media(prefers-reduced-motion:reduce){.rt .ln.live{animation:none}}
+</style>
 </head>
 <body>
 
@@ -164,7 +185,7 @@ button{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,sel
 @media(max-width:520px){.tg span,.seg .lg{display:none}}
 </style>
 <header class="top">
-<a class="logo" href="#overview"><i>↔</i>EHR MVP: Original July 2026 to February 2027 <span>CMS HTE EHR Workgroup</span></a>
+<a class="logo" href="#overview"><i>↔</i>EHR MVP <span>CMS HTE EHR Workgroup · July 2026 to February 2027</span></a>
 <div class="seg" role="group" aria-label="Reading mode"><button id="mplain" aria-pressed="false">Plain<span class="lg"> language</span></button><button id="mtech" aria-pressed="true">Technical<span class="lg"> detail</span></button></div>
 <button id="theme" class="tg" aria-label="Switch theme"><svg id="tgi" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"></svg><span id="tgl">Dark</span></button>
 </header>
@@ -286,8 +307,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Overview</div>
 <h2>What this is, in one minute</h2>
 <p class="lede">CMS asked EHR vendors to make data flow both ways. Today, information mostly leaves the EHR when someone requests it, and patients still fill in paper clipboards. The MVP changes that while keeping the EHR in charge of the medical record.</p>
-<p class="key ponly"><b>Why it matters</b><span>Patients share once, the EHR checks it, a person approves it, and the summary comes back automatically.</span></p>
-<p class="key tonly"><b>What is required</b><span>Build staging with Provenance and a Task, role-based acceptance (EHR-WBK-01 to 05), and the automatic visit summary Bundle at encounter close (EHR-WBK-00a to 00c). Pass test T1.</span></p>
+<p class="key ponly"><b>In short</b><span>Patients share once, the EHR checks it, a person approves it, and the summary comes back automatically.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Build staging with Provenance and a Task, role-based acceptance (EHR-WBK-01 to 05), and the automatic visit summary Bundle at encounter close (EHR-WBK-00a to 00c). Pass test T1.</span></p>
 <div class="three">
 <div class="card"><h3>The problem</h3><p>Exchange runs one way, by request. Patients re-enter their history at every visit, and visit summaries sit behind portals.</p></div>
 <div class="card"><h3>Why it matters</h3><p>Two-way exchange is the CMS ask. It removes the clipboard and gives clinicians reviewed patient information when they need it.</p></div>
@@ -314,8 +335,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Who does what</div>
 <h2>Four roles, one round trip</h2>
 <p class="lede">Every step of the workflow involves one or more of these four groups. Each card says what that group does and which steps it acts in.</p>
-<p class="key ponly"><b>Why it matters</b><span>Every group has a job. No single group can make the round trip work alone.</span></p>
-<p class="key tonly"><b>What is required</b><span>Every step labelled EHR is a vendor obligation. App scopes: patient/QuestionnaireResponse.c and patient/Task.rs. Networks: DCR onboarding, notification delivery within 24 hours, audit feed.</span></p>
+<p class="key ponly"><b>In short</b><span>Every group has a job. No single group can make the round trip work alone.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Every step labelled EHR is a vendor obligation. App scopes: patient/QuestionnaireResponse.c and patient/Task.rs. Networks: DCR onboarding, notification delivery within 24 hours, audit feed.</span></p>
 <div class="roles2" id="rolecards"></div>
 <p class="pat"><b>At the center: the patient.</b> They choose what to share, see what happened to it, and get their visit summary back, all in their own app.</p>
 </section>
@@ -344,8 +365,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">The position</div>
 <h2>The EHR stays the system of record</h2>
 <p class="lede">"System of record" means the EHR holds the official, legal version of a patient's chart. Two-way exchange adds to that record; it never goes around it.</p>
-<p class="key ponly"><b>Why it matters</b><span>Nothing a patient sends becomes part of the official record until a staff member or clinician approves it.</span></p>
-<p class="key tonly"><b>What is required</b><span>Staging is distinct from the legal record; no auto-merge (EHR-WBK-04); Provenance kept (EHR-WBK-02); everything outbound is built from accepted data only.</span></p>
+<p class="key ponly"><b>In short</b><span>Nothing a patient sends becomes part of the official record until a staff member or clinician approves it.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Staging is distinct from the legal record; no auto-merge (EHR-WBK-04); Provenance kept (EHR-WBK-02); everything outbound is built from accepted data only.</span></p>
 <div class="sor">
 <h3>Patients write in through a front door the EHR controls. Everything sent out comes from the record.</h3>
 <div class="rules">
@@ -398,8 +419,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">The workflow</div>
 <h2>One visit, eight steps</h2>
 <p class="lede">What happens at a single Kill the Clipboard visit, from the moment the patient arrives to the summary landing back in their app. The map gives the whole picture; the cards below give every detail, including what happens when something goes wrong.</p>
-<p class="key ponly"><b>Why it matters</b><span>Steps 5 and 7 matter most: a person decides what goes in, and the summary goes back without the patient asking.</span></p>
-<p class="key tonly"><b>What is required</b><span>Task lifecycle received, in-progress, completed, final within 72 hours or by encounter close (EHR-WBK-09). Summary via the patient access API plus endpoint notification; EHR-minted SMART Health Link as fallback (Decision 5).</span></p>
+<p class="key ponly"><b>In short</b><span>Steps 5 and 7 matter most: a person decides what goes in, and the summary goes back without the patient asking.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Task lifecycle received, in-progress, completed, final within 72 hours or by encounter close (EHR-WBK-09). Summary via the patient access API plus endpoint notification; EHR-minted SMART Health Link as fallback (Decision 5).</span></p>
 <div class="pre"><b>Before the visit</b><span>The app is registered with the EHR through Dynamic Client Registration, the patient has verified their identity once at IAL2, may have booked through SMART Scheduling, and may have filled in the pre-visit questionnaires. Covered in guide Workflows 1, 3 and 4.</span></div>
 <div class="chips" id="rfilt" role="group" aria-label="Highlight a role" style="margin-top:16px"></div>
 <p class="cnt2" id="rnote" aria-live="polite"></p>
@@ -416,8 +437,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">What is shared</div>
 <h2>What moves, in which direction</h2>
 <p class="lede">Four kinds of information come in from the patient; five go out from the record. This is the Workgroup's proposed position for CMS to confirm.</p>
-<p class="key ponly"><b>Why it matters</b><span>Four kinds of information come in; five go out, and only from the record.</span></p>
-<p class="key tonly"><b>What is required</b><span>Paths A to D. Only QuestionnaireResponse may be written directly (Decision 10). Events by Subscriptions R5 Backport; queries on US Core 6.1.0 with Purpose of Use.</span></p>
+<p class="key ponly"><b>In short</b><span>Four kinds of information come in; five go out, and only from the record.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Paths A to D. Only QuestionnaireResponse may be written directly (Decision 10). Events by Subscriptions R5 Backport; queries on US Core 6.1.0 with Purpose of Use.</span></p>
 <div class="tw"><table class="stack"><thead><tr><th>Information</th><th>Direction</th><th class="tcol">How it travels</th><th>Lands in · decided by</th><th>When</th></tr></thead><tbody id="share"></tbody></table></div>
 <div class="tech"><b>For implementers</b>Section 3.0 of the guide. Confirming it closes Decisions 5, 8, 9, 10, 11, 12 and 16. Paths: A, SMART Health Link pull; B, direct create of QuestionnaireResponse with scope <code>patient/QuestionnaireResponse.c</code> granted at DCR; C, visit summary via the patient access API plus notification; D, Task read with <code>patient/Task.rs</code>.</div>
 </section>
@@ -444,8 +465,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Ecosystem diagram</div>
 <h2>Three views of one ecosystem</h2>
 <p class="lede">The same two-way ecosystem seen by the Workgroup, by a provider organization, and by a patient. Click the diagram to open it full size.</p>
-<p class="key ponly"><b>Why it matters</b><span>Same system, three viewpoints: the Workgroup's plan, a health system's setup, and a patient's visit.</span></p>
-<p class="key tonly"><b>What is required</b><span>Use cases 1 to 5 active, 6 (write-back) in the MVP, 7 to 12 under investigation. Diagram v2.0, December 7, 2026.</span></p>
+<p class="key ponly"><b>In short</b><span>Same system, three viewpoints: the Workgroup's plan, a health system's setup, and a patient's visit.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Use cases 1 to 5 active, 6 (write-back) in the MVP, 7 to 12 under investigation. Diagram v2.0, December 7, 2026.</span></p>
 <figure class="eco"><button id="ecoopen" aria-label="Open the ecosystem diagram full size"><img src="assets/ecosystem_web.jpg" width="1600" height="1178" alt="HTE EHR Interoperability Ecosystem, Proposed Working Draft v2.0, December 7, 2026: Diagram 1, CMS EHR Workgroup recommended workflow; Diagram 2, provider and health system perspective; December MVP key EHR deliverables; Diagram 3, patient journey and experience."></button>
 <figcaption><span>HTE EHR Interoperability Ecosystem · Proposed Working Draft v2.0 · December 7, 2026 · Vincent Lopez, Chair</span><span class="eb"><button id="ecofull">Open full size</button><button id="ecodl">Download PNG</button></span></figcaption><p class="fine" id="ecomsg" aria-live="polite" style="margin:4px 0 0"></p></figure>
 <div class="tabs" role="tablist" id="tabs">
@@ -471,8 +492,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">What EHRs build · part 1</div>
 <h2>The July 2026 baseline: already delivered</h2>
 <p class="lede">The first round of requirements, 8 capabilities and 35 requirements, was delivered at the July 27, 2026 milestone. It stays in force, and the December MVP is built on top of it.</p>
-<p class="key ponly"><b>Why it matters</b><span>This part is already done and stays in place. December builds on it.</span></p>
-<p class="key tonly"><b>What is required</b><span>35 requirements in force across IDN, PMT, FHR, NPD, SHL, DAT, PCQ, PQQ. Proposed changes: EHR-SHL-03 (stage first), EHR-SHL-04, and the level of EHR-FHR-05.</span></p>
+<p class="key ponly"><b>In short</b><span>This part is already done and stays in place. December builds on it.</span></p>
+<p class="key tonly"><b>Requirement</b><span>35 requirements in force across IDN, PMT, FHR, NPD, SHL, DAT, PCQ, PQQ. Proposed changes: EHR-SHL-03 (stage first), EHR-SHL-04, and the level of EHR-FHR-05.</span></p>
 <div class="caps bl" id="bcaps"></div>
 <p class="fine">Sources: the CMS Health Tech Ecosystem General Availability (GA) requirements document, clean draft of July 1, 2026, as carried into Working Draft 1.1. Data exchange (DAT) also appears as December MVP capability 2, because it is a CMS-mandatory criterion that write-back depends on.</p>
 </section>
@@ -481,8 +502,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">What EHRs build · part 2</div>
 <h2>The MVP: seven capabilities, due February 2027</h2>
 <p class="lede">Write-back is the core; the other six are what it needs to work end to end. An EHR meets the MVP when every SHALL requirement passes its test and the July baseline stays in force.</p>
-<p class="key ponly"><b>Why it matters</b><span>Seven things every EHR must deliver by February 2027. Two of them are required by CMS for an EHR to qualify at all.</span></p>
-<p class="key tonly"><b>What is required</b><span>56 requirements. DAT and NTF are CMS category criteria. Bindings marked recommended await Decisions 1, 4 and 13.</span></p>
+<p class="key ponly"><b>In short</b><span>Seven things every EHR must deliver by February 2027. Two of them are required by CMS for an EHR to qualify at all.</span></p>
+<p class="key tonly"><b>Requirement</b><span>56 requirements. DAT and NTF are CMS category criteria. Bindings marked recommended await Decisions 1, 4 and 13.</span></p>
 <div class="caps" id="caps"></div>
 <p class="fine">Capabilities 2 and 5 are mandatory CMS criteria for the EHR category: an EHR missing either does not qualify. Use case and journey links are proposed and need Workgroup confirmation. Every deliverable is pending vendor validation.</p>
 </section>
@@ -508,8 +529,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Standards explained</div>
 <h2>FHIR, USCDI and the standards behind the MVP</h2>
 <p class="lede">Standards are shared rule books, so every EHR and app speaks the same language. Think of USCDI as the list of what to share, FHIR as the format it travels in, and SMART as the key that lets a trusted app in.</p>
-<p class="key ponly"><b>Why it matters</b><span>You don't need to know the standards to follow the plan. They make sure every system speaks the same language.</span></p>
-<p class="key tonly"><b>What is required</b><span>Agreed: FHIR R4 4.0.1, US Core 6.1.0, USCDI v3. Recommended, pending Decision 24: SMART 2.2.0, SHL 1.0.0, SDC 4.0.0, IPS 2.0.0, UDAP 2.0.0, Subscriptions Backport 1.1.0, IHE Scheduling 1.0.0, BALP 1.1.3.</span></p>
+<p class="key ponly"><b>In short</b><span>You don't need to know the standards to follow the plan. They make sure every system speaks the same language.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Agreed: FHIR R4 4.0.1, US Core 6.1.0, USCDI v3. Recommended, pending Decision 24: SMART 2.2.0, SHL 1.0.0, SDC 4.0.0, IPS 2.0.0, UDAP 2.0.0, Subscriptions Backport 1.1.0, IHE Scheduling 1.0.0, BALP 1.1.3.</span></p>
 <h3 class="h3x">How the standards fit together</h3>
 <p class="pl">Every exchange passes through these layers, from proving who someone is down to keeping a record of what happened.</p>
 <div class="stackd" id="layers"></div>
@@ -539,7 +560,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">All 87 requirements</div>
 <h2>Every requirement, word for word</h2>
 <p class="lede">The exact text an EHR is measured against. SHALL means required; SHOULD means recommended. Filter by capability or search.</p>
-<p class="key tonly"><b>What is required</b><span>SHALL statements must pass their test. Four statements carry proposed changes that need Workgroup agreement before they apply.</span></p>
+<p class="key tonly"><b>Requirement</b><span>SHALL statements must pass their test. Four statements carry proposed changes that need Workgroup agreement before they apply.</span></p>
 <div class="ctrl"><input id="q" type="search" placeholder="Search text or ID, e.g. visit summary, WBK-09" aria-label="Search requirements"></div>
 <div class="chips" id="chips"></div>
 <p class="cnt2" id="cnt"></p>
@@ -551,7 +572,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Conformance tests</div>
 <h2>How an EHR proves it works</h2>
 <p class="lede">Thirteen test scenarios. An EHR passes when it completes the full round trip (T1) and handles every problem case correctly. The December 10 Connect-a-thon was the first test event.</p>
-<p class="key tonly"><b>What is required</b><span>Minimum to pass: T1 end to end plus every negative case, with a dated test log per scenario published where providers and networks can read it.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Minimum to pass: T1 end to end plus every negative case, with a dated test log per scenario published where providers and networks can read it.</span></p>
 <div class="tw"><table class="stack"><thead><tr><th>#</th><th>Scenario</th><th>Expected result</th><th>Requirements</th></tr></thead><tbody id="tests"></tbody></table></div>
 <p class="fine">Still to define: who runs the test harness, whether results are self-attested or network-verified, how this relates to ONC/ASTP certification, and how often to re-attest.</p>
 </section>
@@ -566,8 +587,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 <div class="k">Open decisions</div>
 <h2>Sixteen decisions to close</h2>
 <p class="lede">Four of these block write-back directly (outlined). The Workgroup's Section 3.0 position proposes answers for those four and for 11, 12 and 16. Decisions 17 to 25 cover baseline items and version pins and are in the guide.</p>
-<p class="key ponly"><b>Why it matters</b><span>Four open decisions block write-back. The Workgroup has proposed answers and is waiting on CMS.</span></p>
-<p class="key tonly"><b>What is required</b><span>Blocking: 5, 8, 9, 10. CMS confirmation of Section 3.0 closes 5, 8 to 12 and 16. Decision 14 (liability) is CMS policy.</span></p>
+<p class="key ponly"><b>In short</b><span>Four open decisions block write-back. The Workgroup has proposed answers and is waiting on CMS.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Blocking: 5, 8, 9, 10. CMS confirmation of Section 3.0 closes 5, 8 to 12 and 16. Decision 14 (liability) is CMS policy.</span></p>
 <div class="dec" id="dec"></div>
 </section>
 
@@ -606,8 +627,8 @@ mark{background:#ffe27a;color:#141a3a;border-radius:3px}
 <div class="k">Full implementation guide</div>
 <h2>The full implementation guide</h2>
 <p class="lede">The complete v1.2 text, in short chapters. The v1.2 text still says December 2026; the milestone has since moved to February 2027. Pick your role to see where to start; open only what you need.</p>
-<p class="key ponly"><b>Why it matters</b><span>Start with v1.2 chapter 3 and Part B. The rest is reference material.</span></p>
-<p class="key tonly"><b>What is required</b><span>Appendix A is normative and governs Part A's summaries. Part B is informative. Where V1 and v1.2 differ, v1.2 applies.</span></p>
+<p class="key ponly"><b>In short</b><span>Start with v1.2 chapter 3 and Part B. The rest is reference material.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Appendix A is normative and governs Part A's summaries. Part B is informative. Where V1 and v1.2 differ, v1.2 applies.</span></p>
 <div class="rolepick" role="group" aria-label="Read by role"><span class="lbl">I am</span><button data-g="all" aria-pressed="true">Everyone</button><button data-g="EHR vendors" aria-pressed="false">an EHR vendor</button><button data-g="Providers" aria-pressed="false">a provider or health system</button><button data-g="App developers" aria-pressed="false">a patient app developer</button><button data-g="Networks and CMS" aria-pressed="false">a network or CMS</button></div>
 <div class="startw" id="startw"></div>
 <div class="igbar"><input id="igq" type="search" placeholder="Search the guide, e.g. staging, Provenance, EHR-WBK-06" aria-label="Search the full implementation guide"><button id="igclose">Collapse all</button><button id="igdl" class="pri">Download (.docx)</button></div>
@@ -4271,8 +4292,8 @@ Appointment</td>
 <div class="k">Next steps</div>
 <h2>From position to CMS confirmation</h2>
 <p class="lede">What is done, what is happening now, and what each group should do next.</p>
-<p class="key ponly"><b>Why it matters</b><span>Right now, CMS is reviewing the proposal and EHR vendors are confirming they can build it by February 2027.</span></p>
-<p class="key tonly"><b>What is required</b><span>Close the remaining decisions, define the conformance harness and attestation model, and publish dated T1 to T13 logs.</span></p>
+<p class="key ponly"><b>In short</b><span>Right now, CMS is reviewing the proposal and EHR vendors are confirming they can build it by February 2027.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Close the remaining decisions, define the conformance harness and attestation model, and publish dated T1 to T13 logs.</span></p>
 <ol class="tl" id="tl"></ol>
 <h3 class="h3x">Readiness checklist</h3>
 <p class="pl">Pick your role and tick off what is done. Your ticks stay in this browser only; Copy gives you the list to paste into a plan or email.</p>
@@ -4334,15 +4355,15 @@ Appointment</td>
 <div class="k">Try the round trip</div>
 <h2>Run one visit yourself</h2>
 <p class="lede">Pick a use case and a synthetic patient. Show the check-in QR code, scan it at the front desk, review what arrives, and close the visit. The console underneath shows every API call as it happens: the link being resolved, items written to staging, accepted items written back into the chart, and the summary sent home.</p>
-<p class="key ponly"><b>Why it matters</b><span>Try it to see the rules in action: you cannot accept a medication as front desk, and the summary still arrives if the link is revoked.</span></p>
-<p class="key tonly"><b>What is required</b><span>Five use cases covering T1, T2, T4, T5, T6, T7, T9 and T10. Items are real US Core 6.1.0 resources from Apex Atlas: use the FHIR button on any item to inspect it. Every exchange writes an audit row.</span></p>
+<p class="key ponly"><b>In short</b><span>Try it to see the rules in action: you cannot accept a medication as front desk, and the summary still arrives if the link is revoked.</span></p>
+<p class="key tonly"><b>Requirement</b><span>Five use cases covering T1, T2, T4, T5, T6, T7, T9 and T10. Items are real US Core 6.1.0 resources from Apex Atlas: use the FHIR button on any item to inspect it. Every exchange writes an audit row.</span></p>
 <div class="simtop">
 <div><b class="scl">1 · Choose a use case</b><div class="chips" id="ucase" role="group" aria-label="Use case"></div></div>
 <div><b class="scl">2 · Choose a patient</b><select id="psel" aria-label="Patient"></select><p class="fine" style="margin:6px 0 0">Synthetic patients from Apex Atlas, CMS Connectathon 2026 sample dataset. No real patient data.</p></div>
 </div>
 <div class="sim2" id="sim">
 <div class="gs" id="goals" aria-live="polite"></div>
-<ol class="flow" id="flow" aria-label="Round-trip stages"></ol>
+<div class="rt" id="flow" role="img" aria-label="Two-way exchange: inbound write-back from the patient app to the EHR, and outbound status and visit summary back to the app"></div>
 <div class="stage">
 <div class="ph"><div class="scr" id="phone"></div></div>
 <div class="box fd">
@@ -4665,20 +4686,37 @@ function reset(){ITEMS=itemsFor(pidx);S={phase:'idle',st:{},reason:{},f:{},sel:O
 const kind=k=>k=='admin'?'Front desk':'Clinician';
 function counts(){const v=Object.values(S.st);return{A:v.filter(x=>x=='acc').length,Sx:v.filter(x=>x=='sup'||x=='bad').length,P:v.filter(x=>x=='pen').length,D:v.filter(x=>x=='dec').length}}
 const pickN=()=>ITEMS.filter(i=>S.sel[i.id]);
-const FLOW=[['Show QR','patient app'],['Scan link','SMART Health Link'],['Stage via API','FHIR + Task'],['Review','write-back to chart'],['Close visit','Task completed'],['Summary home','sent to the app']];
-function stageNow(c){if(S.phase=='idle')return 0;if(S.phase=='qr')return S.scanning?1:1;if(S.phase=='closed')return 6;if(S.stage<3)return S.stage;return c.P?3:4}
+const PULSE={};function pulse(k){PULSE[k]=Date.now();setTimeout(()=>{if(S)$('flow').innerHTML=rtSVG(counts())},1700)}
+function rtSVG(c){const now=Date.now(),lv=k=>PULSE[k]&&now-PULSE[k]<1600?' live':'';
+ const sh=S.phase=='shared'||S.phase=='closed',n=Object.keys(S.st).length,staged=c.P+c.A+c.D;
+ const appV=S.phase=='idle'?'Choosing what to share':S.phase=='qr'?'Showing check-in QR':S.phase=='closed'?'Summary received':`${n} item${n==1?'':'s'} sent`;
+ const stV=!sh?'Nothing received yet':S.stage<3?'Checking…':`${staged} staged · ${c.Sx} not staged`;
+ const rcV=c.A?`${c.A} written to chart`:'No patient items yet';
+ const inOn=sh,accOn=c.A>0,outOn=sh&&S.stage>=3;
+ const outV=S.phase=='closed'?'Visit summary sent from the record ✓':outOn?`App reads Task status live: ${c.P?'in review':'ready to close'}`:'Task status, then the visit summary';
+ const node=(x,t,v,on)=>`<g class="nd${on?' on':''}"><rect x="${x}" y="30" width="230" height="62" rx="9"/><text class="t" x="${x+14}" y="56">${t}</text><text class="v" x="${x+14}" y="79">${esc(v)}</text></g>`;
+ return `<svg viewBox="0 0 1000 158" xmlns="http://www.w3.org/2000/svg">
+ <text class="lb in" x="500" y="18" text-anchor="middle">→ INBOUND WRITE-BACK · patient app to EHR</text>
+ <path class="ln in${inOn?' on':''}${lv('in')}" d="M242 61H371"/><path class="${inOn?'hd':'hdx'}" d="M371 54l13 7-13 7z"/>
+ <path class="ln in${accOn?' on':''}${lv('acc')}" d="M616 61H745"/><path class="${accOn?'hd':'hdx'}" d="M745 54l13 7-13 7z"/>
+ <text class="lb2" x="307" y="46" text-anchor="middle">QR · SHL · POST</text>
+ <text class="lb2" x="681" y="46" text-anchor="middle">accept · write</text>
+ ${node(10,'Patient app',appV,S.phase!='idle')}${node(385,'EHR staging',stV,sh)}${node(760,'Legal medical record',rcV,c.A>0)}
+ <path class="ln out${outOn?' on':''}${lv('out')}" d="M875 92V124H125V106"/><path class="${outOn?'hdo':'hdx'}" d="M118 106l7-13 7 13z"/>
+ <text class="lb out" x="500" y="117" text-anchor="middle">← OUTBOUND · EHR to patient app</text><text class="lb2" x="500" y="148" text-anchor="middle">${esc(outV)}</text>
+ </svg>`}
 function render(){
  const c=counts();$('cA').textContent=c.A;$('cS').textContent=c.Sx;$('cP').textContent=c.P;$('cD').textContent=c.D;
  if(S.phase=='shared'&&c.P==0&&Object.keys(S.st).length)S.f.decided=true;
  const ts=S.phase=='idle'||S.phase=='qr'?'Task: none':S.phase=='closed'?'Task: completed':S.stage<3?'Task: receiving…':c.P?(c.A+c.D?'Task: in-progress':'Task: received'):'Task: ready to close';
  $('tstat').textContent=ts;$('tstat').className='pill2 '+(S.phase=='closed'?'g':'');
  $('rfd').setAttribute('aria-pressed',role=='fd');$('rcl').setAttribute('aria-pressed',role=='cl');
- const sn=stageNow(c);$('flow').innerHTML=FLOW.map((f,i)=>`<li class="${i<sn?'done':i==sn?'now':''}" title="${f[0]}: ${f[1]}"><b>${f[0]}</b><span>${f[1]}</span></li>`).join('');
+ $('flow').innerHTML=rtSVG(c);
  const P=pidx>=0?ATLAS[pidx]:null,pk=pickN(),qn=pk.filter(i=>i.g=='q').length,ln=pk.length-qn;
  let ph=`<h4>${P?esc(P.name):'Sample patient'}</h4><div class="bd">✓ IAL2 identity verified${P?` · ${age(P.birth)} · ${esc(P.payer)}`:''}</div>`;
  if(S.phase=='idle'){ph+=`<div class="msg">Checking in at the clinic. Choose what to share; each item is labelled patient-provided.</div>`+ITEMS.map(i=>`<label><input type="checkbox" data-sel="${i.id}" ${S.sel[i.id]?'checked':''}><span>${esc(i.l)}</span></label>`).join('')+`<button id="showqr">${pk.length?'Create check-in QR code':'Check in without sharing'}</button>`}
  else if(S.phase=='qr'){ph+=`<div class="qr">${qrSVG(S.link.uri)}<b>Show this to the front desk</b><small>SMART Health Link · ${ln} item${ln==1?'':'s'} · expires in 15 min${pk.length?'':' · identity only, nothing shared'}</small></div>`+(qn?`<div class="pb">Plus ${qn} questionnaire${qn==1?'':'s'} sent straight to the EHR's FHIR API when scanned (Path B).</div>`:'')+`<button class="sec2" id="cancelqr">Back</button>`}
- else if(S.phase=='shared'){const n=Object.keys(S.st).length;ph+=`<div class="msg"><b>Checked in.</b> ${n} item${n==1?'':'s'} received by the clinic, with a SAML assertion (Purpose of Use: patient request).</div>`+(n?`<div class="tk"><span><b>Live status from the EHR</b></span><span>Task<i>${esc(ts.replace('Task: ',''))}</i></span><span>Accepted<i>${c.A}</i></span><span>Waiting<i>${c.P}</i></span><span>Declined<i>${c.D}</i></span><span>Not staged<i>${c.Sx}</i></span></div>`:`<div class="msg">Nothing shared. Check-in goes ahead as normal (T9).</div>`)}
+ else if(S.phase=='shared'){const n=Object.keys(S.st).length;ph+=`<div class="msg"><b>Checked in.</b> ${n} item${n==1?'':'s'} received by the clinic, with a SAML assertion (Purpose of Use: patient request).</div>`+(n?`<div class="tk"><span><b>← Live status from the EHR</b></span><span>Task<i>${esc(ts.replace('Task: ',''))}</i></span><span>Accepted<i>${c.A}</i></span><span>Waiting<i>${c.P}</i></span><span>Declined<i>${c.D}</i></span><span>Not staged<i>${c.Sx}</i></span></div>`:`<div class="msg">Nothing shared. Check-in goes ahead as normal (T9).</div>`)}
  else{const dx=P&&P.conds.length?P.conds.map(x=>x[0]).join('; '):'Routine wellness visit';const meds=P&&P.meds.length?P.meds.map(m=>nice(m[0])).join(', '):'';
   ph+=`<div class="sum"><b>Visit summary · arrived automatically</b>Diagnoses: ${esc(dx)}<br>Procedure: general examination${meds?`<br>Instructions: continue ${esc(meds)}`:''}<br>Follow-up: return in 3 months<ul>${ITEMS.filter(i=>S.st[i.id]=='acc'&&i.k=='clin').map(i=>`<li>${esc(i.l.split(':')[0])}: added to your record</li>`).join('')}</ul></div><div class="msg"><b>What happened to what you sent</b><br>${c.A} accepted · ${c.Sx} not staged · ${c.D} declined${c.D?' (reasons shown)':''}</div>`+($('revoke').checked?`<div class="msg">Your check-in link was revoked, and the summary still arrived (T7).</div>`:'')}
  $('phone').innerHTML=ph;
@@ -4708,7 +4746,7 @@ async function doScan(){
  log('Front desk','Scanned check-in QR code: '+S.link.uri.slice(0,28)+'…','PATRQT');
  api('Front desk','NOTE','scan → '+S.link.uri.slice(0,34)+'…',0,'QR decoded: link URL, decryption key, expiry and label',S.link.pl);
  api('EHR → link host','POST',`https://${SHLH}/m/${S.link.id}`,200,`Resolve the link: manifest lists ${viaL.length} encrypted file${viaL.length==1?'':'s'}`,{recipient:'Clinic front desk (EHR)',embeddedLengthMax:4096});
- S.scanning=false;S.phase='shared';S.stage=1;log('EHR','Link resolved; IAL2 token and SAML assertion validated (Purpose of Use: PATRQT)','PATRQT');render();await sleep(500);
+ S.scanning=false;S.phase='shared';S.stage=1;pulse('in');log('EHR','Link resolved; IAL2 token and SAML assertion validated (Purpose of Use: PATRQT)','PATRQT');render();await sleep(500);
  if(viaL.length){api('EHR → link host','GET',`https://${SHLH}/f/${S.link.id}/1…${viaL.length}`,200,`Download ${viaL.length} JWE file${viaL.length==1?'':'s'}, decrypt with the key from the QR code`,null);render();await sleep(450)}
  for(const i of viaB){api('Patient app → EHR','POST',`https://${EHR}/fhir/QuestionnaireResponse`,i.fate=='bad'?422:201,i.fate=='bad'?'Rejected: required answer missing; OperationOutcome returned':'Direct FHIR write (Path B) with SMART token + SAML assertion',i.fate=='bad'?{resourceType:'OperationOutcome',issue:[{severity:'error',code:'required',diagnostics:'Item phq2-2 is required but has no answer',expression:['QuestionnaireResponse.item[1]']}]}:i.res);render();await sleep(350)}
  if(!pick.length){S.f.none=true;S.stage=3;log('EHR','No items shared; check-in proceeds','PATRQT','T9');api('EHR','NOTE','check-in complete',0,'Identity only, nothing to stage (T9)',null);$('gate').textContent='Checked in. Nothing to review.';render();return}
@@ -4718,11 +4756,11 @@ async function doScan(){
  for(const i of pick){if(i.fate=='dup'){S.st[i.id]='sup';S.f.dup=true;log('EHR',`${i.l}: duplicate by source identifier, suppressed`,'PATRQT','T2');api('EHR','NOTE',`${rtype(i)} matches chart identifier`,0,`${i.l}: boomerang data suppressed, not staged (T2)`,null)}
   else if(i.fate=='bad'){S.st[i.id]='bad';S.f.bad=true;log('EHR',`${i.l}: failed validation, OperationOutcome returned`,'PATRQT','T6')}
   else{S.st[i.id]='pen';staged.push(i);log('EHR',`${i.l}: staged with Provenance (patient-provided)`,'PATRQT','T1')}}
- S.stage=2;
+ S.stage=2;pulse('in');
  api('EHR','POST',`https://${EHR}/fhir`,200,`Transaction: ${staged.length} item${staged.length==1?'':'s'} written to the staging area, each with a Provenance (patient-provided)`,{resourceType:'Bundle',type:'transaction',entry:staged.slice(0,3).map(i=>({request:{method:'POST',url:rtype(i)},resource:{resourceType:rtype(i),meta:{tag:[{code:'patient-provided'}]}}})).concat(staged.length>3?[{note:`…${staged.length-3} more`}]:[]).concat([{request:{method:'POST',url:'Provenance'},resource:{resourceType:'Provenance',agent:[{type:{text:'author'},who:{reference:pref}}],entity:[{role:'source',what:{display:'SMART Health Link '+S.link.id}}]}}])});
  api('EHR','POST',`https://${EHR}/fhir/Task`,201,`Task ${S.task} opened to track every item (status: received)`,{resourceType:'Task',id:S.task,status:'received',intent:'order',code:{text:'Review patient-provided data'},for:{reference:pref},input:staged.map(i=>({type:{text:rtype(i)},valueString:i.l}))});
  log('EHR',`Task opened for ${staged.length} staged items`,'PATRQT','T1');
- api('Patient app → EHR','GET',`https://${EHR}/fhir/Task/${S.task}`,200,'The app reads the Task to show the patient live status',null);
+ api('Patient app → EHR','GET',`https://${EHR}/fhir/Task/${S.task}`,200,'The app reads the Task to show the patient live status',null);pulse('out');
  S.stage=3;$('gate').textContent='Checks complete: staged items wait for a person with the right role.';render();
 }
 document.getElementById('sim').addEventListener('click',e=>{
@@ -4735,7 +4773,7 @@ document.getElementById('sim').addEventListener('click',e=>{
  const a=b.dataset.a,id=b.dataset.i,it=ITEMS.find(x=>x.id==id);if(!a)return;$('alert').innerHTML='';
  const actor=role=='cl'?'Clinician':'Front desk';
  if(a=='acc'){if(it.k=='clin'&&role!='cl'){S.f.block=true;$('alert').innerHTML=`<p class="alert">Blocked: front-desk staff cannot accept clinical data. Switch to Clinician (T4, EHR-WBK-05).</p>`;log('Front desk',`Tried to accept ${it.l}; blocked by role gate`,'TREAT','T4');api('Front desk','POST',`https://${EHR}/fhir/${rtype(it)}`,403,'Write to chart refused: front-desk role may not accept clinical data (T4)',{resourceType:'OperationOutcome',issue:[{severity:'error',code:'forbidden',diagnostics:'Role front-desk is not permitted to accept clinical items (EHR-WBK-05)'}]});render();return}
-  S.st[id]='acc';if(it.k=='clin')S.f.accClin=true;if(id=='sdoh')S.f.accQ=true;log(actor,`Accepted ${it.l} into the legal record`,'TREAT','T1');
+  S.st[id]='acc';pulse('acc');if(it.k=='clin')S.f.accClin=true;if(id=='sdoh')S.f.accQ=true;log(actor,`Accepted ${it.l} into the legal record`,'TREAT','T1');
   api(actor,'POST',`https://${EHR}/fhir/${rtype(it)}`,201,`Write-back: ${it.l} written into the chart, tagged patient-provided`,{...(it.res&&it.res.resourceType!='Bundle'?it.res:{resourceType:rtype(it)}),meta:{tag:[{code:'patient-provided'}]}});
   api(actor,'PATCH',`https://${EHR}/fhir/Task/${S.task}`,200,'Task output updated: item accepted',[{op:'add',path:'/output/-',value:{type:{text:'accepted'},valueString:it.l}},{op:'replace',path:'/status',value:'in-progress'}])}
  if(a=='dec')S.declining=id;
@@ -4757,7 +4795,7 @@ $('close').addEventListener('click',()=>{S.phase='closed';S.f.close=true;const P
  log('EHR','Task set to completed: all items have a final disposition','PATRQT','T1');
  const acc=ITEMS.filter(i=>S.st[i.id]=='acc');
  api('EHR → patient app','POST',`https://${APP}/fhir/Bundle`,202,'Visit summary written back to the app automatically, built from the legal record (not staging)',{resourceType:'Bundle',type:'document',entry:[{resource:{resourceType:'Composition',status:'final',type:{text:'Visit summary'},subject:{reference:pref}}},{resource:{resourceType:'Encounter',status:'finished'}}].concat(acc.map(i=>({resource:{resourceType:rtype(i),meta:{tag:[{code:'patient-provided'}]}}})))});
- log('EHR','Visit summary built from the record and sent to the patient app','TREAT','T1');
+ log('EHR','Visit summary built from the record and sent to the patient app','TREAT','T1');pulse('out');
  api('EHR → network','POST','https://network.example/notify',200,'Encounter notification to the subscribed network party (Subscriptions backport, T10)',{resourceType:'Bundle',type:'subscription-notification'});
  log('EHR','Encounter notification sent to subscribed network party','TREAT','T10');
  $('gate').textContent='Encounter closed. The summary went home from the record, not from staging.';render()});
@@ -4911,5 +4949,30 @@ secs.forEach(s=>s&&spy.observe(s));
 }
 
 </script>
+<style>
+/* polish pass: quieter, fewer devices */
+.key{display:block;background:none!important;border-radius:0;border-left:2px solid var(--line);padding:2px 0 2px 16px;margin:18px 0 8px;max-width:72ch;font-size:16px}
+.key::before{display:none!important;content:none!important}
+.key b{display:block;color:var(--mute)!important;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.key span{color:var(--ink)}
+.k{color:var(--mute);font-weight:600;font-size:13px;letter-spacing:.01em}
+.eyebrow{color:var(--mute);letter-spacing:.06em}
+.hero h1 .h1b{color:var(--mute);font-weight:600}
+.card,.cap,.role2,.box,.facts div,.auth,.gs,.flow li,.it,.task div,.layer,.rdy{border-radius:10px}
+.cap.core{border:1px solid var(--ink)}
+.cap .n{font-size:14px;font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums;min-width:1.4em}
+.chip{border-radius:6px;font-weight:600}
+.chip.a,.chip.w{background:transparent;border:1px solid var(--line);color:var(--mute)}
+.hero .meta{gap:4px 22px;margin:16px 0 22px}
+.hero .meta .chip{background:none;border:0;padding:0;border-radius:0;color:var(--mute);font-size:13.5px;font-weight:500}
+.facts div{border-top:1px solid var(--line)}
+.auth{border-left:1px solid var(--line);box-shadow:none;max-width:520px}
+.auth .av{background:var(--deep);font-size:17px}
+.art{border-radius:14px}
+.logo i{background:var(--ink);color:var(--bg)}
+.sim2{border-radius:14px}
+main{overflow-x:clip}
+.sim2{padding:12px;gap:10px}
+</style>
 </body>
 </html>
